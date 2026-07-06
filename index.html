@@ -376,6 +376,79 @@
                 }, { threshold: 0.2 });
                 notifObserver.observe(notifSection);
             }
+
+            // --- 自動スライド（オートプレイ）実装 ---
+            const featuresGrid = document.querySelector('.features-grid');
+            if (featuresGrid) {
+                let slideInterval;
+                let isInteracting = false;
+
+                // 次のスライドインデックスを計算
+                const getNextIndex = () => {
+                    const cards = featuresGrid.querySelectorAll('.feature-card');
+                    const containerLeft = featuresGrid.getBoundingClientRect().left;
+                    let activeIndex = 0;
+                    let minDiff = Infinity;
+
+                    cards.forEach((card, index) => {
+                        const rect = card.getBoundingClientRect();
+                        const diff = Math.abs(rect.left - containerLeft);
+                        if (diff < minDiff) {
+                            minDiff = diff;
+                            activeIndex = index;
+                        }
+                    });
+
+                    return (activeIndex + 1) % cards.length;
+                };
+
+                // スライド実行処理
+                const slideNext = () => {
+                    if (isInteracting) return;
+                    
+                    // スクロールが物理的な右端（限界）に達したか判定（遊びを15px設ける）
+                    const maxScrollLeft = featuresGrid.scrollWidth - featuresGrid.clientWidth;
+                    if (featuresGrid.scrollLeft >= maxScrollLeft - 15) {
+                        featuresGrid.scrollTo({
+                            left: 0,
+                            behavior: 'smooth'
+                        });
+                        return;
+                    }
+                    
+                    const cards = featuresGrid.querySelectorAll('.feature-card');
+                    const nextIndex = getNextIndex();
+                    const targetCard = cards[nextIndex];
+
+                    if (targetCard) {
+                        featuresGrid.scrollTo({
+                            left: targetCard.offsetLeft - featuresGrid.offsetLeft - 8,
+                            behavior: 'smooth'
+                        });
+                    }
+                };
+
+                // 自動タイマーの開始
+                const startAutoSlide = () => {
+                    slideInterval = setInterval(slideNext, 4000); // 4秒ごとにスライド
+                };
+
+                // 自動タイマーの停止
+                const stopAutoSlide = () => {
+                    clearInterval(slideInterval);
+                };
+
+                // ユーザーインタラクション時の制御（一時停止）
+                featuresGrid.addEventListener('mouseenter', () => isInteracting = true);
+                featuresGrid.addEventListener('mouseleave', () => isInteracting = false);
+                featuresGrid.addEventListener('touchstart', () => isInteracting = true);
+                featuresGrid.addEventListener('touchend', () => {
+                    // タッチ操作終了後、2秒間は自動スクロールを待機する
+                    setTimeout(() => isInteracting = false, 2000);
+                });
+
+                startAutoSlide();
+            }
         });
     </script>
 </body>

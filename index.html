@@ -4,23 +4,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PO!N - シンプル×創造性のメモアプリ</title>
-    <meta name="description" content="思いついた瞬間、ポンッと残す。PO!Nは、埋もれたメモから新しいひらめきが生まれる創造のためのシンプルメモアプリです。">
-    <meta property="og:title" content="PO!N - シンプル×創造性のメモアプリ">
-    <meta property="og:description" content="思いついた瞬間、ポンッと残す。PO!Nは、埋もれたメモから新しいひらめきが生まれる創造のためのシンプルメモアプリです。">
-    <meta property="og:image" content="assets/ogp.png">
+    <title>PO!N - 「書く・整理・活かす」をシンプルにするアイデアメモアプリ</title>
+    <meta name="description" content="「書こうと思ったのに忘れた」「書いたけど活かせていない」を解決。PO!Nは起動1秒・自動整理・過去メモ通知で、あなたのアイデアを守るメモアプリ。">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-itunes-app" content="app-id=6755642189">
+    <meta name="theme-color" content="#FDF9F0">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    
+    <!-- 
+      SEO NOTE: Firebase Hosting等の本番ドメインが決定したら、
+      下記の "https://YOUR_PROJECT_ID.web.app" を本番URL（例: https://po-n.app）に置換してください。
+    -->
+    <link rel="canonical" href="https://YOUR_PROJECT_ID.web.app/">
+
+    <meta property="og:title" content="PO!N - 「書く・整理・活かす」をシンプルにするアイデアメモアプリ">
+    <meta property="og:description" content="「書こうと思ったのに忘れた」「書いたけど活かせていない」を解決。PO!Nは起動1秒・自動整理・過去メモ通知で、あなたのアイデアを守るメモアプリ。">
+    <meta property="og:image" content="https://YOUR_PROJECT_ID.web.app/assets/ogp2.png">
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="PO!N - シンプル×創造性のメモアプリ">
-    <meta name="twitter:description" content="思いついた瞬間、ポンッと残す。PO!Nは、埋もれたメモから新しいひらめきが生まれる創造のためのシンプルメモアプリです。">
-    <meta name="twitter:image" content="assets/ogp.png">
+    <meta name="twitter:title" content="PO!N - 「書く・整理・活かす」をシンプルにするアイデアメモアプリ">
+    <meta name="twitter:description" content="「書こうと思ったのに忘れた」「書いたけど活かせていない」を解決。PO!Nは起動1秒・自動整理・過去メモ通知で、あなたのアイデアを守るメモアプリ。">
+    <meta name="twitter:image" content="https://YOUR_PROJECT_ID.web.app/assets/ogp2.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+    <!-- SoftwareApplication JSON-LD 構造化データ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "PO!N",
+      "operatingSystem": "iOS",
+      "applicationCategory": "UtilitiesApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "JPY"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "38"
+      }
+    }
+    </script>
 </head>
 
 <body>
@@ -32,14 +64,22 @@
         </div>
     </header>
 
+    <!-- ① HERO：共感フック + 信頼バッジ -->
     <section class="hero">
         <div class="container">
             <img src="assets/po!n-icon.png" alt="PO!N App Icon" class="app-icon fade-in-up">
-            <h1 class="fade-in-up">ひらめきがPO!Nと巡る、<br>チャット感覚のメモアプリ。</h1>
+            <p class="hero-eyebrow fade-in-up">あなたのアイデアは、今日も消えていく</p>
+            <h1 class="fade-in-up">書こうと思ったのに、<br>また忘れた。</h1>
+            <p class="hero-sub fade-in-up">その「もどかしさ」を終わりにする、<br>起動1秒のメモアプリ。</p>
 
-            <div class="store-buttons">
+            <div class="hero-trust-badge fade-in-up">
+                <span class="trust-icon">⚡</span>
+                ストアでPO!Nを見つけた<strong>7人に1人</strong>が、その場でダウンロード。
+            </div>
+
+            <div class="store-buttons fade-in-up">
                 <a href="https://apps.apple.com/us/app/po-n-chat-style-quick-memo/id6755642189" class="store-btn">
-                    <span>App Store</span>
+                    <span>App Store で無料ダウンロード</span>
                 </a>
                 <a href="#" class="store-btn android-btn">
                     <span>Android版リクエスト</span>
@@ -48,162 +88,234 @@
         </div>
     </section>
 
+    <!-- ② あるある3連打：痛みへの共感 → 即解決 -->
+    <section class="pain-section">
+        <div class="container">
+            <p class="pain-section-label fade-in-up">こんな経験、ありませんか？</p>
+            <div class="pain-grid">
+                <div class="pain-card fade-in-up">
+                    <div class="pain-icon">😣</div>
+                    <p class="pain-quote">「メモしようと思ったのに、アプリを開く前に忘れた」</p>
+                    <div class="pain-arrow">↓</div>
+                    <p class="pain-resolve">PO!N なら<strong>起動1秒</strong>。思いついた瞬間に間に合う。</p>
+                </div>
+                <div class="pain-card fade-in-up">
+                    <div class="pain-icon">😓</div>
+                    <p class="pain-quote">「書いたはずなのに、どこに書いたか分からなくなった」</p>
+                    <div class="pain-arrow">↓</div>
+                    <p class="pain-resolve"><strong>自動カテゴリ分類</strong>で、書いたメモが迷子にならない。</p>
+                </div>
+                <div class="pain-card fade-in-up">
+                    <div class="pain-icon">😔</div>
+                    <p class="pain-quote">「書きっぱなしで、結局"デジタルの埃"になっている」</p>
+                    <div class="pain-arrow">↓</div>
+                    <p class="pain-resolve"><strong>過去メモ通知</strong>が、忘れた頃にアイデアを届ける。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ③ 解決策の宣言 -->
     <section class="intro">
         <div class="container">
-            <h2 class="fade-in-up">PO!Nとは？</h2>
+            <h2 class="fade-in-up">PO!N は、<br class="sp-only">あなたのアイデアを育てるメモアプリです。</h2>
             <p class="intro-text fade-in-up">
-                PO!N は、チャットのようにスラスラ書けて、<br class="pc-only">
-                あとから “忘れた頃に” 過去メモを届けてくれる<br class="pc-only">
-                シンプルで、創造性を刺激するメモアプリです。
+                書く摩擦をゼロに。整理の手間もゼロに。<br class="pc-only">
+                思考のフローを止めずに書き続けて、<br class="pc-only">
+                PO!N があなたの代わりに、アイデアを守り、届けます。
             </p>
         </div>
     </section>
 
+    <!-- ④ 実績数字：信頼の根拠 -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item fade-in-up">
+                    <span class="stat-number">308<span class="stat-unit">件</span></span>
+                    <span class="stat-label">アイデアが吐き出された</span>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <span class="stat-number">458<span class="stat-unit">回</span></span>
+                    <span class="stat-label">AIが"過去の自分"と再接続</span>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <span class="stat-number">14<span class="stat-unit">%</span></span>
+                    <span class="stat-label">見た人がその場でダウンロード</span>
+                </div>
+            </div>
+            <p class="stats-note fade-in-up">※ 直近120日間のデータより</p>
+        </div>
+    </section>
+
+    <!-- ⑤ 機能 × ベネフィット -->
     <section class="features">
         <div class="container">
             <div class="section-header">
-                <h2>PO!Nの特徴</h2>
-                <p>直感的で美しいインターフェース</p>
+                <h2>PO!Nの3つの仕組み</h2>
+                <p>「書く・整理・活かす」すべてをシンプルに解決</p>
             </div>
             <div class="features-grid">
                 <div class="feature-card fade-in-up">
                     <img src="assets/screens/1.png" alt="チャット形式のメモ画面">
-                    <h3>📝 チャットのように書けるメモUI</h3>
+                    <h3>📝 チャットUIで、書く摩擦ゼロ</h3>
+                    <p class="feature-benefit">タイトルも、フォルダも、フォーマットも不要。自分宛てにメッセージを送る感覚で、思いついたままためらわず書ける。</p>
                 </div>
                 <div class="feature-card fade-in-up">
                     <img src="assets/screens/4.png" alt="自動でカテゴリ分析されたメモのリスト表示画面">
-                    <h3>🔍 カテゴリー自動解析で整理いらず</h3>
-                </div>
-                <div class="feature-card fade-in-up">
-                    <img src="assets/screens/5.png" alt="カレンダービュー画面">
-                    <h3>📅 カレンダー＆リストの2つの一覧ビュー</h3>
+                    <h3>🔍 自動カテゴリ分類で、整理いらず</h3>
+                    <p class="feature-benefit">書いたそばから自動でグループ化。「あれ、どこに書いた？」が起きない。整理する時間を、考える時間に使える。</p>
                 </div>
                 <div class="feature-card fade-in-up">
                     <img src="assets/screens/2.png" alt="通知が来た時の画面">
-                    <h3>🔔 過去のメモをリコメンドする通知機能</h3>
-                </div>
-                <div class="feature-card fade-in-up">
-                    <img src="assets/screens/3.png" alt="新規メモ作成画面">
-                    <h3>⚡ 起動1秒で入力できるスピード設計</h3>
+                    <h3>🔔 過去メモ通知で、書いて終わりにしない</h3>
+                    <p class="feature-benefit">忘れた頃に届く通知。眠っていたアイデアが今の思考と交差して、新しいひらめきが生まれる。</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="use-cases">
+    <!-- ⑥ 通知ビジュアル：情緒的体験の見せ方 -->
+    <section class="notification-demo">
         <div class="container">
             <div class="section-header">
-                <h2>利用シーン</h2>
-                <p>こんな時に、PO!Nが役立ちます</p>
+                <h2>「過去の自分」と、偶然再会する。</h2>
+                <p>忘れた頃に、こんな通知が届きます</p>
             </div>
-            <div class="use-cases-list">
-                <div class="use-case-item fade-in-up">
-                    <div class="use-case-number">01</div>
-                    <div class="use-case-content">
-                        <h3>ひらめきを一瞬でメモ</h3>
-                        <p>アイデアは突然やってきます。PO!N なら起動してすぐ、考えるより先に“ポンッ”と残せます。</p>
+            <div class="notif-demo-wrap fade-in-up">
+                <div class="phone-notif-stack">
+                    <div class="phone-notif notif-1">
+                        <div class="notif-app-row">
+                            <span class="notif-app-icon">📌</span>
+                            <span class="notif-app-name">PO!N BOX</span>
+                            <span class="notif-time">今</span>
+                        </div>
+                        <p class="notif-body">1年前の今日、あなたは<strong>「止まる勇気」</strong>について書いていました。</p>
+                    </div>
+                    <div class="phone-notif notif-2">
+                        <div class="notif-app-row">
+                            <span class="notif-app-icon">📌</span>
+                            <span class="notif-app-name">PO!N BOX</span>
+                            <span class="notif-time">昨日</span>
+                        </div>
+                        <p class="notif-body">3日前にこんなメモを書いていました：<strong>「余白のUIデザイン」</strong></p>
+                    </div>
+                    <div class="phone-notif notif-3">
+                        <div class="notif-app-row">
+                            <span class="notif-app-icon">✨</span>
+                            <span class="notif-app-name">PO!N AIサジェスト</span>
+                            <span class="notif-time">2日前</span>
+                        </div>
+                        <p class="notif-body">「このメモ、春頃の<strong>『静かな朝』</strong>と響き合っている気がします。」</p>
                     </div>
                 </div>
-                <div class="use-case-item fade-in-up">
-                    <div class="use-case-number">02</div>
-                    <div class="use-case-content">
-                        <h3>思考を整理したいとき</h3>
-                        <p>チャットのように書くだけで、自然と流れがまとまります。タイトルやフォルダ分けの手間はありません。</p>
-                    </div>
-                </div>
-                <div class="use-case-item fade-in-up">
-                    <div class="use-case-number">03</div>
-                    <div class="use-case-content">
-                        <h3>忘れたアイデアの再発見</h3>
-                        <p>昔のメモは忘れられてしまうもの。PO!N は通知で “過去の自分の言葉” を届け、ひらめきを再生させます。</p>
-                    </div>
+                <div class="notif-demo-copy fade-in-up">
+                    <h3>書いた記憶は薄れても、<br>アイデアは消えない。</h3>
+                    <p>PO!N は、眠ったメモを"過去の自分からの手紙"として届けます。ふとした通知が、今の思考と交差して、新しいひらめきの火花になる。</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="benefits">
+    <!-- ⑦ 競合比較表 -->
+    <section class="comparison-section">
         <div class="container">
             <div class="section-header">
-                <h2>PO!Nを選ぶメリット</h2>
-                <p>シンプルだからこそ、生まれる価値</p>
+                <h2>なぜ、PO!N なのか？</h2>
+                <p>他のツールとの違いを比べてみてください</p>
             </div>
-            <div class="benefits-grid">
-                <div class="benefit-card fade-in-up">
-                    <h3>思考を止めない</h3>
-                    <p>「何を書こう？」と構える必要はありません。思いついたまま書けば、それがそのままメモになります。</p>
-                </div>
-                <div class="benefit-card fade-in-up">
-                    <h3>分類ストレスゼロ</h3>
-                    <p>面倒なフォルダ管理は不要。PO!N が軽いテキスト解析でカテゴリーを自動判定し、自然と整います。</p>
-                </div>
-                <div class="benefit-card fade-in-up">
-                    <h3>埋もれたメモが蘇る</h3>
-                    <p>“書いて終わり”にしません。通知で過去のメモを再発見させ、書いたことを無駄にしません。</p>
-                </div>
-                <div class="benefit-card fade-in-up">
-                    <h3>新しいひらめき</h3>
-                    <p>過去の自分と今の思考が交差する。それが “ひらめきの爆発” を生み出します。</p>
-                </div>
-                <div class="benefit-card fade-in-up">
-                    <h3>シンプルで続く</h3>
-                    <p>起動が速く、UIはミニマル。複雑な機能がないから、誰でも無理なく続けられます。</p>
-                </div>
+            <div class="comparison-table-wrap fade-in-up">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>比較項目</th>
+                            <th class="col-poin">PO!N</th>
+                            <th>標準メモアプリ</th>
+                            <th>Notion 等</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>起動・入力の速さ</td>
+                            <td class="col-poin"><span class="check">⚡</span> <strong>起動1秒</strong><br><small>チャット感覚で即入力</small></td>
+                            <td><span class="neutral">◯</span> 普通<br><small>新規作成の手間あり</small></td>
+                            <td><span class="cross">△</span> 重い<br><small>起動・ページ読込が遅い</small></td>
+                        </tr>
+                        <tr>
+                            <td>分類・整理の手間</td>
+                            <td class="col-poin"><span class="check">✅</span> <strong>完全不要</strong><br><small>AIがタイトルを自動生成</small></td>
+                            <td><span class="cross">✗</span> 必要<br><small>手動でタイトル・フォルダ分け</small></td>
+                            <td><span class="cross">✗</span> 非常に高い<br><small>タグ・DB設定が重い</small></td>
+                        </tr>
+                        <tr>
+                            <td>過去メモの見返し</td>
+                            <td class="col-poin"><span class="check">✅</span> <strong>自動通知</strong><br><small>時間差で再会できる</small></td>
+                            <td><span class="cross">✗</span> 埋もれる<br><small>検索しないと出てこない</small></td>
+                            <td><span class="cross">✗</span> 忘れる<br><small>意図的に開かないと見返せない</small></td>
+                        </tr>
+                        <tr>
+                            <td>思考の深掘り</td>
+                            <td class="col-poin"><span class="check">✅</span> <strong>スレッド形式で追記</strong><br><small>同じ文脈で対話的に続けられる</small></td>
+                            <td><span class="cross">✗</span> 単一テキスト<br><small>流れが見えない</small></td>
+                            <td><span class="neutral">◯</span> 可能だが複雑<br><small>UIのハードルが高い</small></td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
         </div>
     </section>
 
-    <section class="brand-core">
+    <!-- ⑧ ユーザーの声：Social Proof -->
+    <section class="social-proof">
         <div class="container">
             <div class="section-header">
-                <h2>PO!N に込められた5つの意味</h2>
+                <h2>使った人の声</h2>
+                <p>「続かなかった」から「毎日書いてる」へ</p>
             </div>
-            <div class="brand-core-list">
-                <div class="core-item fade-in-up">
-                    <h3>① ひらめきの PO!N</h3>
-                    <p>アイデアが “ポンッ” と生まれる瞬間を逃さない。</p>
+            <div class="reviews-grid">
+                <div class="review-card fade-in-up">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">「Notionはデータベースの整理が面倒で続かなかった。PO!NはLINEを送る感覚で書けて、勝手にタイトルもついて整理されるから、気負わずに毎日書ける。」</p>
+                    <div class="review-author">
+                        <span class="review-persona">30代・フリーランスデザイナー</span>
+                    </div>
                 </div>
-                <div class="core-item fade-in-up">
-                    <h3>② すぐ PO!N と残せる</h3>
-                    <p>起動1秒。思いついたらすぐ書けるスピード感。</p>
-                </div>
-                <div class="core-item fade-in-up">
-                    <h3>③ 過去メモが PO!N と返る</h3>
-                    <p>忘れた頃に通知で届き、記憶が蘇る。</p>
-                </div>
-                <div class="core-item fade-in-up">
-                    <h3>④ リズムよく PO!N PO!N</h3>
-                    <p>チャット感覚で、ためらわずに書き続けられる。</p>
-                </div>
-                <div class="core-item fade-in-up">
-                    <h3>⑤ 循環する PO!N</h3>
-                    <p>メモが返り、気づきが生まれ、また新しいひらめきへ。</p>
+                <div class="review-card fade-in-up">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">「書いたメモって二度と見返さないことが多かったけど、PO!Nから『1年前の今日こんなこと書いてたよ』って通知が来ると、当時の自分の考えが新鮮に思い出せて面白い。」</p>
+                    <div class="review-author">
+                        <span class="review-persona">20代・クリエイター</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- ⑨ ブランドフィロソフィー -->
     <section class="philosophy">
         <div class="container philosophy-content">
             <h2>PO!N は、ひらめきが循環するメモアプリです。</h2>
             <p>浮かんだ瞬間に PO!N と書けて、<br>忘れた頃に PO!N と返ってくる。</p>
             <p>そのPO!Nが、また次のひらめきを生む。</p>
-            <strong>“いいアイデアは、ひらめき × タイミング”</strong>
+            <strong>"いいアイデアは、ひらめき × タイミング"</strong>
         </div>
     </section>
 
+    <!-- ⑩ CTA：感情訴求 + 安心感 -->
     <section class="cta">
         <div class="container">
-            <h2>さあ、新しいメモ体験を始めよう</h2>
-            <p>あなたの創造性を、PO!Nで解放しませんか？</p>
+            <p class="cta-eyebrow">登録不要・完全無料</p>
+            <h2>あなたのアイデアを、<br>眠らせるのをやめよう。</h2>
+            <p>まず書いてみる。それだけでいい。</p>
             <div class="store-buttons">
                 <a href="https://apps.apple.com/us/app/po-n-chat-style-quick-memo/id6755642189" class="store-btn">
-                    <span>App Store</span>
+                    <span>App Store で無料ダウンロード</span>
                 </a>
                 <a href="#" class="store-btn android-btn">
                     <span>Android版リクエスト</span>
                 </a>
             </div>
+            <p class="cta-web-note">PC派の方は <a href="https://pon.expo.app/" target="_blank">Web版</a> もどうぞ</p>
         </div>
     </section>
 
@@ -211,8 +323,8 @@
         <div class="container">
             <div class="footer-links">
                 <a href="https://forms.gle/9gjtkswW93uWp2XcA" target="_blank">不具合やご意見はこちらから</a>
-                <a href="https://flash-dry-d44.notion.site/PO-N-2b34e407ca09809883a7dd73be8c38c4"
-                    target="_blank">プライバシーポリシー</a>
+                <a href="terms.html">利用規約</a>
+                <a href="privacy.html">プライバシーポリシー</a>
             </div>
             <p>&copy; 2024 PO!N</p>
         </div>
@@ -220,23 +332,32 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', () => {
-            const observerOptions = {
-                root: null,
-                rootMargin: '0px',
-                threshold: 0.1
-            };
-
-            const observer = new IntersectionObserver((entries, observer) => {
+            const observer = new IntersectionObserver((entries, obs) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
                         entry.target.classList.add('visible');
-                        observer.unobserve(entry.target); // Only animate once
+                        obs.unobserve(entry.target);
                     }
                 });
-            }, observerOptions);
+            }, { root: null, rootMargin: '0px', threshold: 0.1 });
 
-            const elementsToAnimate = document.querySelectorAll('.fade-in-up');
-            elementsToAnimate.forEach(el => observer.observe(el));
+            document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+
+            // Notification cards: staggered reveal when section comes into view
+            const notifSection = document.querySelector('.notification-demo');
+            if (notifSection) {
+                const notifObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            document.querySelectorAll('.phone-notif').forEach(card => {
+                                card.classList.add('visible');
+                            });
+                            notifObserver.disconnect();
+                        }
+                    });
+                }, { threshold: 0.2 });
+                notifObserver.observe(notifSection);
+            }
         });
     </script>
 </body>

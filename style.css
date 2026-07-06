@@ -742,14 +742,44 @@ footer {
     text-align: left;
 }
 
-/* Feature grid: 3-column on desktop (now 3 cards) */
 .features-grid {
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    gap: 32px;
+    padding: 24px 8px;
+    scrollbar-width: none; /* Firefox用：スクロールバー非表示 */
+}
+
+.features-grid::-webkit-scrollbar {
+    display: none; /* Safari/Chrome用：スクロールバー非表示 */
+}
+
+.features-grid .feature-card {
+    flex: 0 0 calc(33.333% - 22px); /* PCでは3枚が綺麗に並び、4枚目が見切れる */
+    scroll-snap-align: start;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    padding: 32px 24px;
+    text-align: left;
+}
+
+@media (max-width: 1024px) {
+    .features-grid .feature-card {
+        flex: 0 0 calc(50% - 16px); /* タブレットでは2枚表示 */
+    }
 }
 
 @media (max-width: 768px) {
     .features-grid {
-        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 24px 20px;
+        margin: 0 -20px; /* 端までスワイプ領域を広げる */
+    }
+    .features-grid .feature-card {
+        flex: 0 0 82%; /* スマホでは1枚表示（次が見切れる） */
+        scroll-snap-align: center;
     }
 }
 

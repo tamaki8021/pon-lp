@@ -25,7 +25,7 @@
 
         <header class="policy-header">
             <h1>Privacy Policy</h1>
-            <p class="policy-meta">Effective Date: 2025-11-22 | Last Updated: 2025-11-22</p>
+            <p class="policy-meta">Effective Date: 2025-11-22 | Last Updated: 2026-07-11</p>
         </header>
 
         <main class="policy-body">
@@ -36,13 +36,24 @@
 
             <h2>2. Information We Collect</h2>
             
-            <h3>2-1. Notes Entered by the User</h3>
+            <h3>2-1. Account Authentication Credentials</h3>
+            <p>If you sign in using a Google or Apple account to utilize the Cloud Sync feature, we collect the following:</p>
             <ul>
-                <li>All notes you enter are <strong>stored locally on your device</strong>.</li>
-                <li>No note content is sent to any server, accessed by the developer, or shared with third parties.</li>
+                <li>User ID (unique UID for authentication)</li>
+                <li>Email address</li>
+                <li>Display name and profile picture (if configured on your sign-in account)</li>
             </ul>
 
-            <h3>2-2. Usage Data (Firebase Analytics)</h3>
+            <h3>2-2. Synced Notes and App Data</h3>
+            <p>When the Cloud Sync feature is enabled, the data you create within the App is securely sent to and stored on Cloud Firestore (Google Cloud Platform):</p>
+            <ul>
+                <li>Content of your notes (text)</li>
+                <li>Categories and keywords</li>
+                <li>Timestamps (created/updated times) of the notes</li>
+            </ul>
+            <p>*If Cloud Sync is not used, this data remains stored locally on your device only.</p>
+
+            <h3>2-3. Usage Data (Firebase Analytics)</h3>
             <p>We use Firebase Analytics to collect <strong>anonymous usage data</strong>, including:</p>
             <ul>
                 <li>App launches and screen views</li>
@@ -50,10 +61,9 @@
                 <li>Session data</li>
                 <li>OS version, device model, app version</li>
             </ul>
-            <p>*No note content is collected.</p>
             <p>*No personally identifiable information is included.</p>
 
-            <h3>2-3. Crash Logs (Firebase Crashlytics)</h3>
+            <h3>2-4. Crash Logs (Firebase Crashlytics)</h3>
             <p>To improve stability, we collect crash-related data such as:</p>
             <ul>
                 <li>Exception details and stack traces</li>
@@ -62,9 +72,9 @@
             </ul>
             <p>*No personal information or note content is collected.</p>
 
-            <h3>2-4. Notification Tokens</h3>
-            <p>A device notification token may be collected to send push notifications.</p>
-            <p>It is <strong>not</strong> linked to note content or personal data.</p>
+            <h3>2-5. Notification Tokens</h3>
+            <p>A device notification token is collected to send push notifications.</p>
+            <p>It is <strong>not</strong> linked directly to your note content or personal identity.</p>
 
             <hr>
 
@@ -72,39 +82,43 @@
             <p>Collected information is used solely for:</p>
             <ul>
                 <li>Providing core features of the App</li>
+                <li>Identity verification and account management for Cloud Sync</li>
+                <li>Backing up sync data and synchronizing across multiple devices</li>
                 <li>Improving app performance and fixing issues</li>
                 <li>Delivering push notifications</li>
                 <li>Understanding usage to improve UX</li>
             </ul>
-            <p>Note content is <strong>never</strong> used for analytics.</p>
 
             <hr>
 
             <h2>4. Data Management & Third-Party Sharing</h2>
             <ul>
-                <li>All notes are stored locally and never uploaded.</li>
-                <li>Data sent to Firebase is limited to anonymous technical information.</li>
+                <li>Your synced notes are only accessible by logging into your own account. Neither the developer nor third parties can read your notes.</li>
+                <li>Authentication and sync data are stored securely on Google Cloud Platforms (Firebase).</li>
+                <li>When you perform "Delete Account" in the App, or request account/data deletion, all your authentication and sync data stored on the servers are **immediately and permanently deleted**.</li>
                 <li>We do not share personal data with third parties unless required by law.</li>
             </ul>
 
             <hr>
 
             <h2>5. Third-Party Services Used</h2>
-            <p>This App uses:</p>
+            <p>This App uses the following third-party services to store, authenticate, and analyze data:</p>
             <ul>
+                <li><strong>Firebase Authentication</strong> (Login & authentication)</li>
+                <li><strong>Cloud Firestore</strong> (Cloud Sync & database storage)</li>
                 <li><strong>Firebase Analytics</strong> (usage analysis)</li>
                 <li><strong>Firebase Crashlytics</strong> (crash reporting)</li>
             </ul>
-            <p>Data processing complies with their respective privacy policies.</p>
+            <p>Data processing complies with Google/Firebase's respective privacy policies.</p>
 
             <hr>
 
             <h2>6. User Rights</h2>
             <p>You have the right to:</p>
             <ul>
-                <li>View, edit, and delete your notes</li>
+                <li>View, edit, and delete your registered account and sync data</li>
+                <li>Immediately delete your account and all server-side sync data via the in-app "Delete Account" feature</li>
                 <li>Change notification settings</li>
-                <li>Delete the app to remove all local data</li>
                 <li>Request deletion of analytics-related data via our support contact</li>
             </ul>
 

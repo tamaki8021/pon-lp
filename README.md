@@ -19,60 +19,50 @@
 
 ---
 
-## 🚀 Firebase Hosting デプロイ手順
+## 🤖 CI/CD (GitHub Actions 自動デプロイ)
 
-このプロジェクトを Firebase Hosting で公開する手順です。
+本プロジェクトには、**GitHub Actions を利用した Firebase Hosting への自動統合（CI/CD）パイプライン**が構築されています。ローカルから手動でデプロイする必要はなく、Git の操作に連動して安全に公開されます。
 
-### 1. 前提条件のインストール
-Node.js がインストールされている環境で、Firebase CLI ツールをインストールします。
+### ⚡ 自動デプロイの挙動
 
-```bash
-# Firebase CLIのインストール
-npm install -g firebase-tools
-
-# Firebaseへのログイン（ブラウザが開きます）
-firebase login
+```mermaid
+graph TD
+    A[コードを変更] --> B{Git操作の選択}
+    B -- Pull Request 作成 --> C[Preview Channel へ自動デプロイ]
+    C --> D[確認用のプレビューURL発行]
+    B -- mainブランチへマージ/Push --> E[Live Channel へ自動デプロイ]
+    E --> F[本番公開サイトに即時反映]
 ```
 
-### 2. 初期設定（初回のみ）
-プロジェクトのルートディレクトリで以下のコマンドを実行し、セットアップを行います。
+#### ① プルリクエスト（PR）作成時：プレビュー環境の自動生成
+機能の追加や修正の PR を作成すると、GitHub Actions がトリガーされ、Firebase Hosting に**確認専用のプレビュー用一時URL**を自動生成して PR コメントへ投稿します。
+- メインサイトに影響を与えることなく、実機やブラウザでのレイアウト確認が行えます。
 
-```bash
-firebase init hosting
-```
-
-**セットアップ時の選択肢:**
-1. **Project Setup**:
-   - 新規作成、または既存のFirebaseプロジェクトを選択します。
-2. **What do you want to use as your public directory?**:
-   - `.` （ピリオド）と入力し、現在のディレクトリをそのまま公開対象（Public）に指定します。
-3. **Configure as a single-page app?**:
-   - `No` と選択します（複数ページ `privacy.html` や `terms.html` があるため）。
-4. **Set up automatic builds and deploys with GitHub?**:
-   - `No` （必要に応じてYesでGitHub Actionsと連携してください）。
-5. **File ./index.html already exists. Overwrite?**:
-   - **必ず `No` と答えてください**（作成したLPが上書きされるのを防ぎます）。
-
-### 3. デプロイ
-初期設定が完了したら、以下のコマンドで公開できます。
-
-```bash
-firebase deploy
-```
-コマンド実行後、ターミナルに表示される `Hosting URL` (例: `https://YOUR_PROJECT_ID.web.app`) にてアクセス可能になります。
+#### ② main ブランチへのマージ/Push時：本番環境への自動デプロイ
+PR が `main` ブランチにマージ、または `main` ブランチに直接 Push されると、自動的にビルドが行われ、本番サイトへ即時デプロイされます。
 
 ---
 
-## ⚠️ デプロイ後の重要事項（SEO・OGPの設定）
-デプロイ後、公開URLが確定したら `index.html` 内の以下のプレースホルダー部分を実際の公開URLに変更してください。
+## 🚀 手動デプロイ手順（開発環境での設定）
 
-* **canonical URL**:
-  ```html
-  <link rel="canonical" href="https://YOUR_PROJECT_ID.web.app/">
-  ```
-* **OGP画像 URL**:
-  ```html
-  <meta property="og:image" content="https://YOUR_PROJECT_ID.web.app/assets/ogp2.png">
-  <meta name="twitter:image" content="https://YOUR_PROJECT_ID.web.app/assets/ogp2.png">
-  ```
+何らかの理由でローカルPCから直接 Firebase Hosting に手動デプロイする際の手順です。
+
+### 1. Firebase CLI のログイン
+```bash
+# ツールが未導入の場合
+npm install -g firebase-tools
+
+# Firebaseへのログイン（認証用ブラウザが開きます）
+firebase login
+```
+
+### 2. ローカルでの手動デプロイコマンド
+```bash
+# 本番環境（Live Channel）へ直接デプロイする
+firebase deploy --only hosting
+
+# 期限付き（例: 12時間有効）のプレビュー用URLを手動で発行する
+firebase hosting:channel:deploy temporary-preview-name
+```
+
 

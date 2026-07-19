@@ -2,4 +2,5 @@
 .agents/
 skills-lock.json
 *.log
+assets/screens/backup-*/
 

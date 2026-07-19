@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>PO!N Store Screenshots Template</title>
+<style>
+  /* ============================================================
+     PO!N ストアスクショテンプレート（iPhone 6.9インチ: 1320×2868）
+     使い方: template.html?slide=1 〜 ?slide=5 を開いて
+     ビューポート幅1320でfullPageスクリーンショットを撮る。
+     コピー変更は下の <section> 内のテキストを書き換えるだけ。
+     配色はLP(style.css)のブランドトークンと同期させること。
+     ============================================================ */
+  :root {
+    --bg: #FDF9F0;          /* LP --bg-color */
+    --text: #4A4A4A;        /* LP --text-color */
+    --accent: #E05A33;      /* スクショ用アクセント。LPの#FF9B7Fは縮小表示で淡すぎるため一段濃く（design-review指摘1） */
+    --w: 1320px;
+    --h: 2868px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: var(--w); }
+  body {
+    font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    color: var(--text);
+  }
+  .slide {
+    width: var(--w);
+    height: var(--h);
+    background: var(--bg);
+    display: none;              /* ?slide=N で該当スライドだけ表示 */
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+  }
+  .slide.active { display: flex; }
+
+  /* 紙質テクスチャ（Gemini生成 bg-texture.png）を全スライドに極薄で重ねる */
+  .slide::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url(assets/bg-texture.png) center / cover no-repeat;
+    opacity: 0.55;
+    pointer-events: none;
+  }
+  .copy, .device { position: relative; z-index: 1; }
+
+  /* スライド1専用の装飾（多用しない） */
+  /* グロー: Gemini画像は拡大時に矩形エッジが出たためCSS radial-gradientに置換（2026-07-19 目視レビューで判断） */
+  .slide[data-slide="1"]::after {
+    content: "";
+    position: absolute;
+    left: 50%; top: 18%;
+    transform: translateX(-50%);
+    width: 1750px; height: 1750px;
+    background: radial-gradient(circle, rgba(255, 212, 196, 0.5) 0%, rgba(253, 249, 240, 0) 62%);
+    z-index: 0;
+    pointer-events: none;
+  }
+  .motif { position: absolute; top: 140px; right: 70px; width: 290px;
+           mix-blend-mode: multiply; opacity: 0.3; z-index: 0; }
+
+  .copy {
+    padding: 200px 110px 90px;
+    text-align: center;
+  }
+  .headline {
+    font-size: 118px;
+    font-weight: 700;
+    line-height: 1.32;
+    letter-spacing: 0.01em;
+  }
+  .headline .accent { color: var(--accent); }
+  .sub {
+    margin-top: 56px;
+    font-size: 52px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: #7A7268;
+  }
+
+  .device {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+  }
+  .device > img {
+    width: 1020px;              /* 1320中の約77%。上テキスト/下実機の2分割 */
+    display: block;
+    filter: drop-shadow(0 40px 80px rgba(74, 62, 40, 0.18));
+    mix-blend-mode: multiply;   /* ベゼル込みPNGの白背景をクリームに溶かす（design-review指摘2） */
+  }
+  /* 実機をわずかに下へ逃がし「続きがある」感を出す（競合1枚目の型） */
+  .device.bleed > img, .device.bleed .frame { margin-bottom: -240px; }
+
+  /* 生スクショ（フレームなし1206×2622等）用のCSSデバイスフレーム */
+  .frame {
+    width: 1016px;
+    min-height: 2160px;
+    border-radius: 140px;
+    border: 20px solid #2A2724;
+    background: #FBF6EC;        /* 画像が短い場合の下部はアプリ背景色で埋める */
+    overflow: hidden;
+    box-shadow: 0 40px 80px rgba(74, 62, 40, 0.18);
+  }
+  .frame img { width: 100%; display: block; }
+</style>
+</head>
+<body>
+
+<!-- =============== 1枚目: カテゴリ宣言 =============== -->
+<section class="slide" data-slide="1">
+  <img class="motif" src="assets/pop-motif.png" alt="">
+  <div class="copy">
+    <div class="headline">チャットみたいに<br>書ける、<br><span class="accent">シンプルメモ帳</span></div>
+    <div class="sub">タイトルも、フォルダも、いらない。</div>
+  </div>
+  <div class="device bleed"><div class="frame"><img src="assets/memo.png" alt=""></div></div>
+</section>
+
+<!-- =============== 2枚目: 起動1秒 =============== -->
+<section class="slide" data-slide="2">
+  <div class="copy">
+    <div class="headline">開いた瞬間、<br><span class="accent">もう書ける。</span></div>
+    <div class="sub">思いつきが消える前に、ポンっと残す。</div>
+  </div>
+  <div class="device bleed"><div class="frame"><img src="assets/new_memo.png" alt=""></div></div>
+</section>
+
+<!-- =============== 3枚目: 自動分類 =============== -->
+<section class="slide" data-slide="3">
+  <div class="copy">
+    <div class="headline">整理は、<br><span class="accent">アプリにおまかせ。</span></div>
+    <div class="sub">書くだけで、自動でカテゴリ分け。</div>
+  </div>
+  <div class="device bleed"><div class="frame"><img src="assets/memo_list_top.png" alt=""></div></div>
+</section>
+
+<!-- =============== 4枚目: PO!N BOX（独自機能） =============== -->
+<section class="slide" data-slide="4">
+  <div class="copy">
+    <div class="headline">忘れた頃に、<br><span class="accent">メモが返ってくる。</span></div>
+    <div class="sub">過去のメモが通知で届いて、<br>新しいひらめきに。</div>
+  </div>
+  <div class="device bleed"><div class="frame"><img src="assets/room2.png" alt=""></div></div>
+</section>
+
+<!-- =============== 5枚目: カレンダー =============== -->
+<section class="slide" data-slide="5">
+  <div class="copy">
+    <div class="headline">思考の軌跡が、<br><span class="accent">カレンダーに。</span></div>
+    <div class="sub">「あの日、何を考えてた？」が、ひと目で。</div>
+  </div>
+  <div class="device bleed"><div class="frame"><img src="assets/calendar.png" alt=""></div></div>
+</section>
+
+<script>
+  const n = new URLSearchParams(location.search).get("slide") || "1";
+  const el = document.querySelector(`[data-slide="${n}"]`);
+  (el || document.querySelector('[data-slide="1"]')).classList.add("active");
+</script>
+</body>
+</html>

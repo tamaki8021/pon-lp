@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PO!N Store Screenshots Template (English)</title>
+<style>
+  /* ============================================================
+     PO!N Store Screenshot Template — English Version
+     Based on ja template. Dimensions: 1284×2778 (6.7-inch).
+     Usage: template_en.html?slide=1 ~ ?slide=5
+     ============================================================ */
+  :root {
+    --bg: #FDF9F0;
+    --text: #4A4A4A;
+    --accent: #E05A33;
+    --w: 1284px;
+    --h: 2778px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: var(--w); }
+  body {
+    font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+    color: var(--text);
+  }
+  .slide {
+    width: var(--w);
+    height: var(--h);
+    background: var(--bg);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+  }
+  .slide.active { display: flex; }
+
+  /* Paper texture overlay */
+  .slide::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url(assets/bg-texture.png) center / cover no-repeat;
+    opacity: 0.55;
+    pointer-events: none;
+  }
+  .copy, .device { position: relative; z-index: 1; }
+
+  /* Slide 1 glow effect */
+  .slide[data-slide="1"]::after {
+    content: "";
+    position: absolute;
+    left: 50%; top: 18%;
+    transform: translateX(-50%);
+    width: 1700px; height: 1700px;
+    background: radial-gradient(circle, rgba(255, 212, 196, 0.5) 0%, rgba(253, 249, 240, 0) 62%);
+    z-index: 0;
+    pointer-events: none;
+  }
+  .motif { position: absolute; top: 136px; right: 68px; width: 282px;
+           mix-blend-mode: multiply; opacity: 0.3; z-index: 0; }
+
+  .copy {
+    padding: 194px 107px 87px;
+    text-align: center;
+  }
+  .headline {
+    font-size: 108px;
+    font-weight: 700;
+    line-height: 1.28;
+    letter-spacing: -0.01em;
+  }
+  .headline .accent { color: var(--accent); }
+  .sub {
+    margin-top: 54px;
+    font-size: 50px;
+    font-weight: 500;
+    line-height: 1.6;
+    color: #7A7268;
+  }
+
+  .device {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .frame {
+    width: 988px;
+    min-height: 2100px;
+    border-radius: 136px;
+    border: 19px solid #2A2724;
+    background: #FBF6EC;
+    overflow: hidden;
+    box-shadow: 0 39px 78px rgba(74, 62, 40, 0.18);
+  }
+  .frame img { width: 100%; display: block; }
+
+  .device.bleed > img, .device.bleed .frame { margin-bottom: -233px; }
+</style>
+</head>
+<body>
+
+<!-- =============== Slide 1: Category Declaration =============== -->
+<section class="slide" data-slide="1">
+  <img class="motif" src="assets/pop-motif.png" alt="">
+  <div class="copy">
+    <div class="headline">Write Like<br>You're Chatting.<br><span class="accent">Simple Notes.</span></div>
+    <div class="sub">No titles. No folders. Just write.</div>
+  </div>
+  <div class="device bleed"><div class="frame"><img src="assets/memo.png" alt=""></div></div>
+</section>
+
+<!-- =============== Slide 2: Instant Launch =============== -->
+<section class="slide" data-slide="2">
+  <div class="copy">
+    <div class="headline">Open & Write.<br><span class="accent">In One Second.</span></div>
+    <div class="sub">Capture ideas before they slip away.</div>
+  </div>
+  <div class="device bleed"><div class="frame"><img src="assets/new_memo.png" alt=""></div></div>
+</section>
+
+<!-- =============== Slide 3: Auto-Categorize =============== -->
+<section class="slide" data-slide="3">
+  <div class="copy">
+    <div class="headline">Organizing?<br><span class="accent">Already Done.</span></div>
+    <div class="sub">Just write — notes sort themselves.</div>
+  </div>
+  <div class="device bleed"><div class="frame"><img src="assets/memo_list_top.png" alt=""></div></div>
+</section>
+
+<!-- =============== Slide 4: PO!N BOX (Unique Feature) =============== -->
+<section class="slide" data-slide="4">
+  <div class="copy">
+    <div class="headline">Forgotten Notes<br><span class="accent">Come Back to You.</span></div>
+    <div class="sub">Past notes resurface as notifications,<br>sparking fresh ideas.</div>
+  </div>
+  <div class="device bleed"><div class="frame"><img src="assets/room2.png" alt=""></div></div>
+</section>
+
+<!-- =============== Slide 5: Calendar =============== -->
+<section class="slide" data-slide="5">
+  <div class="copy">
+    <div class="headline">Your Thoughts,<br><span class="accent">On a Calendar.</span></div>
+    <div class="sub">"What was I thinking that day?" — at a glance.</div>
+  </div>
+  <div class="device bleed"><div class="frame"><img src="assets/calendar.png" alt=""></div></div>
+</section>
+
+<script>
+  const n = new URLSearchParams(location.search).get("slide") || "1";
+  const el = document.querySelector(`[data-slide="${n}"]`);
+  (el || document.querySelector('[data-slide="1"]')).classList.add("active");
+</script>
+</body>
+</html>

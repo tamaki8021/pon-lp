@@ -170,10 +170,76 @@ a:hover {
 .feature-card img {
     max-width: 100%;
     height: auto;
-    border-radius: 16px;
-    margin-bottom: 24px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-radius: 0;
+    margin-bottom: 0;
+    box-shadow: none;
+    display: block;
 }
+
+/* iPhone 17 Device Frame — ultra-thin bezel, titanium finish */
+.device-frame {
+    position: relative;
+    display: inline-block;
+    margin: 0 auto 28px;
+    max-width: 220px;
+    /* Titanium-inspired gradient frame */
+    background: linear-gradient(
+        145deg,
+        #2c2c2e 0%,
+        #3a3a3c 20%,
+        #48484a 50%,
+        #3a3a3c 80%,
+        #2c2c2e 100%
+    );
+    border-radius: 44px;
+    padding: 8px;
+    /* Layered shadow for depth + subtle titanium edge highlight */
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.12),
+        0 12px 40px rgba(0, 0, 0, 0.18),
+        inset 0 0.5px 0 rgba(255, 255, 255, 0.12),
+        inset 0 -0.5px 0 rgba(0, 0, 0, 0.3);
+}
+
+.device-frame img {
+    border-radius: 36px;
+    display: block;
+    width: 100%;
+    height: auto;
+    /* Screen glass effect */
+    box-shadow: inset 0 0 0 0.5px rgba(255, 255, 255, 0.08);
+}
+
+/* Dynamic Island — iPhone 17 style (compact pill) */
+.device-frame::before {
+    content: '';
+    position: absolute;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 56px;
+    height: 16px;
+    background: #1c1c1e;
+    border-radius: 10px;
+    z-index: 2;
+    box-shadow: 0 0 0 0.5px rgba(255, 255, 255, 0.06);
+}
+
+/* Power button (right side) */
+.device-frame::after {
+    content: '';
+    position: absolute;
+    right: -2.5px;
+    top: 96px;
+    width: 2.5px;
+    height: 36px;
+    background: linear-gradient(180deg, #48484a 0%, #3a3a3c 100%);
+    border-radius: 0 2px 2px 0;
+    box-shadow: 0.5px 0 1px rgba(0, 0, 0, 0.3);
+}
+
+/* Volume buttons (left side — using the card's pseudo won't work,
+   so we add a subtle visual hint via box-shadow on the frame) */
 
 .feature-card h3 {
     font-size: 1.2rem;

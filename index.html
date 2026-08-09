@@ -16,6 +16,10 @@
       下記の "https://YOUR_PROJECT_ID.web.app" を本番URL（例: https://po-n.app）に置換してください。
     -->
     <link rel="canonical" href="https://pon-app-e17b3.web.app/">
+    <link rel="alternate" hreflang="ja" href="https://pon-app-e17b3.web.app/" />
+    <link rel="alternate" hreflang="en" href="https://pon-app-e17b3.web.app/index-en.html" />
+    <link rel="alternate" hreflang="zh-TW" href="https://pon-app-e17b3.web.app/index-zh-TW.html" />
+    <link rel="alternate" hreflang="ko" href="https://pon-app-e17b3.web.app/index-ko.html" />
 
     <meta property="og:title" content="PO!N ポン - シンプルなチャットメモ帳・アイデアメモ">
     <meta property="og:description" content="「書こうと思ったのに忘れた」「書いたけど活かせていない」を解決。PO!Nは起動1秒・自動整理・過去メモ通知で、あなたのアイデアを守るメモアプリ。">
@@ -60,6 +64,14 @@
 <body>
     <header class="global-header fade-in-up">
         <div class="container header-container">
+            <div class="lang-select-wrap">
+                <select class="lang-select" onchange="location.href=this.value;">
+                    <option value="index.html" selected>🇯🇵 日本語</option>
+                    <option value="index-en.html">🇺🇸 English</option>
+                    <option value="index-zh-TW.html">🇹🇼 繁體中文</option>
+                    <option value="index-ko.html">🇰🇷 한국어</option>
+                </select>
+            </div>
             <a href="https://pon.expo.app/" class="web-login-btn">
                 <span>Web版を利用する</span>
             </a>

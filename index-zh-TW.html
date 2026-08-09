@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PO!N — 像聊天一樣隨手記下的靈感筆記 App</title>
+    <meta name="description" content="「明明想寫下來卻忘了」「寫了卻沒用到？」PO!N 1秒啟動、自動分類、舊筆記定期提醒，為你捕捉並守護每一個珍貴靈感。">
+    <meta name="robots" content="index, follow">
+    <meta name="apple-itunes-app" content="app-id=6755642189">
+    <meta name="theme-color" content="#FDF9F0">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+    <link rel="canonical" href="https://pon-app-e17b3.web.app/index-zh-TW.html">
+    <link rel="alternate" hreflang="ja" href="https://pon-app-e17b3.web.app/" />
+    <link rel="alternate" hreflang="en" href="https://pon-app-e17b3.web.app/index-en.html" />
+    <link rel="alternate" hreflang="zh-TW" href="https://pon-app-e17b3.web.app/index-zh-TW.html" />
+    <link rel="alternate" hreflang="ko" href="https://pon-app-e17b3.web.app/index-ko.html" />
+
+    <meta property="og:title" content="PO!N — 像聊天一樣隨手記下的靈感筆記 App">
+    <meta property="og:description" content="「明明想寫下來卻忘了」「寫了卻沒用到？」PO!N 1秒啟動、自動分類、舊筆記定期提醒，為你捕捉並守護每一個珍貴靈感。">
+    <meta property="og:image" content="https://pon-app-e17b3.web.app/assets/ogp2.png">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PO!N — 像聊天一樣隨手記下的靈感筆記 App">
+    <meta name="twitter:description" content="「明明想寫下來卻忘了」「寫了卻沒用到？」PO!N 1秒啟動、自動分類、舊筆記定期提醒，為你捕捉並守護每一個珍貴靈感。">
+    <meta name="twitter:image" content="https://pon-app-e17b3.web.app/assets/ogp2.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+    <!-- SoftwareApplication JSON-LD 結構化資料 -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "PO!N",
+      "operatingSystem": "iOS",
+      "applicationCategory": "UtilitiesApplication",
+      "description": "像聊天一樣隨手記下的靈感筆記 App。1秒啟動、自動分類、舊筆記定期提醒。",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "TWD"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "38"
+      }
+    }
+    </script>
+</head>
+
+<body>
+    <header class="global-header fade-in-up">
+        <div class="container header-container">
+            <div class="lang-select-wrap">
+                <select class="lang-select" onchange="location.href=this.value;">
+                    <option value="index.html">🇯🇵 日本語</option>
+                    <option value="index-en.html">🇺🇸 English</option>
+                    <option value="index-zh-TW.html" selected>🇹🇼 繁體中文</option>
+                    <option value="index-ko.html">🇰🇷 한국어</option>
+                </select>
+            </div>
+            <a href="https://pon.expo.app/" class="web-login-btn">
+                <span>使用 Web 版</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- ① HERO：共鳴痛點 + 信任標章 -->
+    <section class="hero">
+        <div class="container">
+            <img src="assets/po!n-icon.png" alt="PO!N App Icon" class="app-icon fade-in-up">
+            <p class="hero-eyebrow fade-in-up">你的靈感，今天也在悄悄溜走。</p>
+            <h1 class="fade-in-up">明明想寫下來，<br>卻又忘了。</h1>
+            <p class="hero-sub fade-in-up">1秒啟動的筆記 App，<br>為你終結這份遺憾。</p>
+
+            <div class="hero-trust-badge fade-in-up">
+                <span class="trust-icon">⚡</span>
+                在 App Store 發現 PO!N 的每 <strong>8 人中就有 1 人</strong>當場下載。
+            </div>
+
+            <div class="store-buttons fade-in-up">
+                <a href="https://apps.apple.com/app/po-n-chat-style-quick-memo/id6755642189" class="store-btn">
+                    <span>App Store 免費下載</span>
+                </a>
+                <a href="https://forms.gle/Af7TfjqmTxg9rf936" target="_blank" rel="noopener noreferrer" class="store-btn android-btn">
+                    <span>許願 Android 版</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ② 痛點三連擊：產生共鳴 → 即刻解決 -->
+    <section class="pain-section">
+        <div class="container">
+            <p class="pain-section-label fade-in-up">你是否也有過這樣的經驗？</p>
+            <div class="pain-grid">
+                <div class="pain-card fade-in-up">
+                    <div class="pain-icon">😣</div>
+                    <p class="pain-quote">「本來想記下來，但在打開 App 之前就忘了」</p>
+                    <div class="pain-arrow">↓</div>
+                    <p class="pain-resolve">PO!N <strong>1秒超速啟動</strong>。靈感浮現的瞬間即刻捕捉。</p>
+                </div>
+                <div class="pain-card fade-in-up">
+                    <div class="pain-icon">😓</div>
+                    <p class="pain-quote">「明明寫過了，卻找不到當初寫在哪裡」</p>
+                    <div class="pain-arrow">↓</div>
+                    <p class="pain-resolve"><strong>AI 自動分類</strong>，讓寫下的筆記不再迷路。</p>
+                </div>
+                <div class="pain-card fade-in-up">
+                    <div class="pain-icon">😔</div>
+                    <p class="pain-quote">「寫完就放著，最後成了數位灰塵」</p>
+                    <div class="pain-arrow">↓</div>
+                    <p class="pain-resolve"><strong>舊筆記自動提醒</strong>，在忘記時將靈感重新送達。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ③ 解決方案宣言 -->
+    <section class="intro">
+        <div class="container">
+            <h2 class="fade-in-up">PO!N 是一款<br class="sp-only">培育你靈感的筆記 App。</h2>
+            <p class="intro-text fade-in-up">
+                零記錄阻力。零整理負擔。<br class="pc-only">
+                不中斷思考流暢度，隨手記錄，<br class="pc-only">
+                PO!N 會替你守護靈感，並在最佳時機送達。
+            </p>
+        </div>
+    </section>
+
+    <!-- ④ 實績數據：信任依據 -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item fade-in-up">
+                    <span class="stat-number">308<span class="stat-unit"> 個</span></span>
+                    <span class="stat-label">靈感被即時捕捉記錄</span>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <span class="stat-number">458<span class="stat-unit"> 次</span></span>
+                    <span class="stat-label">AI 協助使用者與「過去的自己」重新連結</span>
+                </div>
+                <div class="stat-item fade-in-up">
+                    <span class="stat-number">14<span class="stat-unit">%</span></span>
+                    <span class="stat-label">瀏覽者當場下載安裝</span>
+                </div>
+            </div>
+            <p class="stats-note fade-in-up">※ 基於近 120 天數據統計</p>
+        </div>
+    </section>
+
+    <!-- ⑤ 特點 × 效益（5 大特色） -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>PO!N 的 5 大特色</h2>
+                <p>「記錄・整理・活用」一次極簡解決</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card fade-in-up">
+                    <div class="device-frame"><img src="assets/screens/1.png" alt="對話式筆記畫面"></div>
+                    <h3>📝 聊天 UI，零記錄阻力</h3>
+                    <p class="feature-benefit">無需填寫標題、分類資料夾或調整格式。就像傳訊息給自己一樣，閃過什麼就寫什麼。</p>
+                </div>
+                <div class="feature-card fade-in-up">
+                    <div class="device-frame"><img src="assets/screens/3.png" alt="新增筆記畫面"></div>
+                    <h3>⚡ 1秒啟動，不漏接任何靈感</h3>
+                    <p class="feature-benefit">打開 App 瞬間即進入輸入狀態。極速設計，徹底防止「想記下來卻在開 App 前忘光」。</p>
+                </div>
+                <div class="feature-card fade-in-up">
+                    <div class="device-frame"><img src="assets/screens/4.png" alt="自動分類筆記列表"></div>
+                    <h3>🔍 自動分類，完全無需手動整理</h3>
+                    <p class="feature-benefit">邊寫 AI 邊自動幫你分門別類。不再困惑「當初記在哪？」，把整理的時間留給思考。</p>
+                </div>
+                <div class="feature-card fade-in-up">
+                    <div class="device-frame"><img src="assets/screens/5.png" alt="日曆視角畫面"></div>
+                    <h3>📅 日曆與列表雙視角</h3>
+                    <p class="feature-benefit">提供依日期回顧的日曆與俯瞰全貌的列表。兩種視角，直覺追溯過去的思考軌跡。</p>
+                </div>
+                <div class="feature-card fade-in-up">
+                    <div class="device-frame"><img src="assets/screens/2.png" alt="收到通知時的畫面"></div>
+                    <h3>🔔 舊筆記提醒，不再寫完就忘</h3>
+                    <p class="feature-benefit">在不經意時收到過去筆記的推送。讓沉睡的靈感與當下的思考交會，激發全新火花。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ⑥ 推送視覺：情感體驗展示 -->
+    <section class="notification-demo">
+        <div class="container">
+            <div class="section-header">
+                <h2>與「過去的自己」不期而遇。</h2>
+                <p>在快要忘記時，會收到這樣的溫馨提醒</p>
+            </div>
+            <div class="notif-demo-wrap fade-in-up">
+                <div class="phone-notif-stack">
+                    <div class="phone-notif notif-1">
+                        <div class="notif-app-row">
+                            <span class="notif-app-icon">📌</span>
+                            <span class="notif-app-name">PO!N BOX</span>
+                            <span class="notif-time">剛剛</span>
+                        </div>
+                        <p class="notif-body">一年前的今天，你寫下了關於<strong>「停下腳步的勇氣」</strong>。</p>
+                    </div>
+                    <div class="phone-notif notif-2">
+                        <div class="notif-app-row">
+                            <span class="notif-app-icon">📌</span>
+                            <span class="notif-app-name">PO!N BOX</span>
+                            <span class="notif-time">昨天</span>
+                        </div>
+                        <p class="notif-body">3天前你記下了這句話：<strong>「留白的 UI 設計」</strong></p>
+                    </div>
+                    <div class="phone-notif notif-3">
+                        <div class="notif-app-row">
+                            <span class="notif-app-icon">✨</span>
+                            <span class="notif-app-name">PO!N AI 靈感建議</span>
+                            <span class="notif-time">2天前</span>
+                        </div>
+                        <p class="notif-body">「這則筆記，似乎與你春天寫下的<strong>『寧靜清晨』</strong>相互呼應。」</p>
+                    </div>
+                </div>
+                <div class="notif-demo-copy fade-in-up">
+                    <h3>記錄的記憶或許會淡去，<br>但靈感永遠不會消失。</h3>
+                    <p>PO!N 會將沉睡的筆記化為「來自過去自己的信件」。一次偶然的通知，與當前的思緒碰撞，成為新靈感的火花。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ⑦ 競品比較表 -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>為什麼選擇 PO!N？</h2>
+                <p>看看 PO!N 與其他工具的差異</p>
+            </div>
+            <div class="comparison-table-wrap fade-in-up">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>比較項目</th>
+                            <th class="col-poin">PO!N</th>
+                            <th>內建預設筆記</th>
+                            <th>Notion 等工具</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>啟動與輸入速度</td>
+                            <td class="col-poin"><span class="check">⚡</span>
+                                <strong>1秒極速啟動</strong><br><small>聊天感即時輸入</small></td>
+                            <td><span class="neutral">◯</span> 普通<br><small>需點擊建立新筆記</small></td>
+                            <td><span class="cross">△</span> 較慢<br><small>開啟與載入較重</small></td>
+                        </tr>
+                        <tr>
+                            <td>分類整理負擔</td>
+                            <td class="col-poin"><span class="check">✅</span>
+                                <strong>完全無需手動</strong><br><small>AI 自動生成標題分類</small></td>
+                            <td><span class="cross">✗</span> 需要<br><small>手動輸入標題分類</small></td>
+                            <td><span class="cross">✗</span> 非常繁重<br><small>設定標籤與資料庫繁瑣</small></td>
+                        </tr>
+                        <tr>
+                            <td>回顧舊筆記</td>
+                            <td class="col-poin"><span class="check">✅</span>
+                                <strong>自動推送提醒</strong><br><small>隔一段時間重新相遇</small></td>
+                            <td><span class="cross">✗</span> 容易沉沒<br><small>不主動搜尋就找不到</small></td>
+                            <td><span class="cross">✗</span> 容易遺忘<br><small>不特地打開就不會看</small></td>
+                        </tr>
+                        <tr>
+                            <td>深化思考延伸</td>
+                            <td class="col-poin"><span class="check">✅</span>
+                                <strong>對話串形式補充</strong><br><small>在相同情境下持續對話</small></td>
+                            <td><span class="cross">✗</span> 單一純文字<br><small>看不出脈絡演變</small></td>
+                            <td><span class="neutral">◯</span> 可行但複雜<br><small>UI 使用門檻較高</small></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ⑧ 使用者心聲：Social Proof -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="section-header">
+                <h2>使用者真實評價</h2>
+                <p>從「三分鐘熱度」變為「每天都在寫」</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card fade-in-up">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">
+                        「以前用 Notion 覺得整理資料庫太麻煩根本堅持不久。PO!N 用起來就像在傳 LINE，會自動幫忙下標題和分類，完全沒有壓力，現在每天都會隨手寫。」</p>
+                    <div class="review-author">
+                        <span class="review-persona">30多歲 • 接案設計師</span>
+                    </div>
+                </div>
+                <div class="review-card fade-in-up">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">
+                        「以前寫的筆記幾乎不會再看第二遍，但 PO!N 收到『一年前的今天你寫了這個』的通知時，能以新鮮的角度重新想起當下的想法，覺得非常有趣。」</p>
+                    <div class="review-author">
+                        <span class="review-persona">20多歲 • 內容創作者</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ⑨ 品牌哲學 -->
+    <section class="philosophy">
+        <div class="container philosophy-content">
+            <h2>PO!N 是一款讓靈感不斷循環的筆記 App。</h2>
+            <p>靈感浮現的瞬間隨手 PO!N 一聲記下，<br>在快要忘記時 PO!N 一聲驚喜傳回。</p>
+            <p>而這聲 PO!N，又將引發下一次的新靈感。</p>
+            <strong>"好的靈感 = 閃光點 × 時機"</strong>
+        </div>
+    </section>
+
+    <!-- ⑩ CTA：情感訴求 + 安心感 -->
+    <section class="cta">
+        <div class="container">
+            <p class="cta-eyebrow">免註冊・完全免費</p>
+            <h2>別再讓你的靈感<br>繼續沉睡了。</h2>
+            <p>先隨手寫下第一句，這樣就夠了。</p>
+            <div class="store-buttons">
+                <a href="https://apps.apple.com/app/po-n-chat-style-quick-memo/id6755642189" class="store-btn">
+                    <span>App Store 免費下載</span>
+                </a>
+                <a href="https://forms.gle/Af7TfjqmTqmTxg9rf936" target="_blank" rel="noopener noreferrer" class="store-btn android-btn">
+                    <span>許願 Android 版</span>
+                </a>
+            </div>
+            <p class="cta-web-note">電腦族群也歡迎使用 <a href="https://pon.expo.app/" target="_blank">Web 版</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="https://forms.gle/9gjtkswW93uWp2XcA" target="_blank">回報問題與意見回饋</a>
+                <a href="terms-en.html">服務條款 (Terms)</a>
+                <a href="privacy-en.html">隱私權政策 (Privacy)</a>
+            </div>
+            <p>&copy; 2024 PO!N</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            }, { root: null, rootMargin: '0px', threshold: 0.1 });
+
+            document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+
+            const notifSection = document.querySelector('.notification-demo');
+            if (notifSection) {
+                const notifObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            document.querySelectorAll('.phone-notif').forEach(card => {
+                                card.classList.add('visible');
+                            });
+                            notifObserver.disconnect();
+                        }
+                    });
+                }, { threshold: 0.2 });
+                notifObserver.observe(notifSection);
+            }
+
+            const featuresGrid = document.querySelector('.features-grid');
+            if (featuresGrid) {
+                let slideInterval;
+                let isInteracting = false;
+
+                const getNextIndex = () => {
+                    const cards = featuresGrid.querySelectorAll('.feature-card');
+                    const containerLeft = featuresGrid.getBoundingClientRect().left;
+                    let activeIndex = 0;
+                    let minDiff = Infinity;
+
+                    cards.forEach((card, index) => {
+                        const rect = card.getBoundingClientRect();
+                        const diff = Math.abs(rect.left - containerLeft);
+                        if (diff < minDiff) {
+                            minDiff = diff;
+                            activeIndex = index;
+                        }
+                    });
+
+                    return (activeIndex + 1) % cards.length;
+                };
+
+                const slideNext = () => {
+                    if (isInteracting) return;
+                    
+                    const maxScrollLeft = featuresGrid.scrollWidth - featuresGrid.clientWidth;
+                    if (featuresGrid.scrollLeft >= maxScrollLeft - 15) {
+                        featuresGrid.scrollTo({
+                            left: 0,
+                            behavior: 'smooth'
+                        });
+                        return;
+                    }
+                    
+                    const cards = featuresGrid.querySelectorAll('.feature-card');
+                    const nextIndex = getNextIndex();
+                    const targetCard = cards[nextIndex];
+
+                    if (targetCard) {
+                        featuresGrid.scrollTo({
+                            left: targetCard.offsetLeft - featuresGrid.offsetLeft - 8,
+                            behavior: 'smooth'
+                        });
+                    }
+                };
+
+                const startAutoSlide = () => {
+                    slideInterval = setInterval(slideNext, 4000);
+                };
+
+                featuresGrid.addEventListener('mouseenter', () => isInteracting = true);
+                featuresGrid.addEventListener('mouseleave', () => isInteracting = false);
+                featuresGrid.addEventListener('touchstart', () => isInteracting = true);
+                featuresGrid.addEventListener('touchend', () => {
+                    setTimeout(() => isInteracting = false, 2000);
+                });
+
+                startAutoSlide();
+            }
+        });
+    </script>
+</body>
+
+</html>

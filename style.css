@@ -52,7 +52,43 @@ a:hover {
 .header-container {
     display: flex;
     justify-content: flex-end;
+    gap: 12px;
+    align-items: center;
 }
+
+.lang-select-wrap {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.lang-select {
+    font-family: var(--font-family);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-color);
+    padding: 8px 32px 8px 14px;
+    background: #ffffff;
+    border-radius: 50px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    cursor: pointer;
+    outline: none;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%3C%234A4A4A' d='M1.41 0L6 4.58 10.59 0 12 1.41l-6 6-6-6z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.lang-select:hover, .lang-select:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 155, 127, 0.15);
+    border-color: var(--accent-color);
+}
+
 
 .web-login-btn {
     font-size: 0.95rem;

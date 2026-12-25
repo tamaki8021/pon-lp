@@ -25,7 +25,7 @@
 
         <header class="policy-header">
             <h1>Privacy Policy</h1>
-            <p class="policy-meta">Effective Date: 2025-11-22 | Last Updated: 2026-07-11</p>
+            <p class="policy-meta">Effective Date: 2025-11-22 | Last Updated: 2026-12-25</p>
         </header>
 
         <main class="policy-body">
@@ -51,7 +51,7 @@
                 <li>Categories and keywords</li>
                 <li>Timestamps (created/updated times) of the notes</li>
             </ul>
-            <p>*If Cloud Sync is not used, this data remains stored locally on your device only.</p>
+            <p>*If Cloud Sync is not used, this data is not stored on our servers and is stored only on your device. However, on iOS, the content of your notes may be sent to Google as described in "2-7. AI Suggestions," whether or not you use Cloud Sync.</p>
 
             <h3>2-3. Usage Data (Firebase Analytics)</h3>
             <p>We use Firebase Analytics to collect <strong>anonymous usage data</strong>, including:</p>
@@ -76,6 +76,33 @@
             <p>A device notification token is collected to send push notifications.</p>
             <p>It is <strong>not</strong> linked directly to your note content or personal identity.</p>
 
+            <h3>2-6. Advertising Data (Google AdMob)</h3>
+            <p>The iOS version of the App displays banner ads provided by Google AdMob. When ads are delivered, Google's advertising SDK may automatically collect the following information and send it to Google:</p>
+            <ul>
+                <li>Identifiers for your device or the App</li>
+                <li>IP address and the approximate location estimated from it</li>
+                <li>Interactions with ads and the App, such as ad views and taps</li>
+                <li>Diagnostic information about app performance and errors</li>
+            </ul>
+            <p>We request only non-personalized ads and do not show ads based on your interests. Even for non-personalized ads, identifiers may be used to limit how often you see the same ad and to produce aggregated ad reports, and the content of the App and your approximate location may be used to select ads.</p>
+            <p>*The App does not request tracking permission on iOS and does not track you using the advertising identifier (IDFA).</p>
+            <p>*We do not send the content of your notes to Google for ad delivery. The web version does not display ads.</p>
+
+            <h3>2-7. AI Suggestions (Firebase AI Logic / Gemini API)</h3>
+            <p>The iOS version of the App includes a feature in which AI offers suggestions, such as a new perspective, based on your notes. To generate a suggestion, we send the following information to Google's generative AI service (Gemini API):</p>
+            <ul>
+                <li>The text of the note concerned</li>
+                <li>The type of category assigned to the note</li>
+            </ul>
+            <p>This information is sent when the category is "Idea," "Insight," or "Memo," in the following cases:</p>
+            <ul>
+                <li>When you save the first entry of a new note and no similar notes are found (sent automatically)</li>
+                <li>When you choose to generate an AI suggestion</li>
+            </ul>
+            <p>This applies even if you are not signed in or do not use Cloud Sync. There is currently no setting to turn off automatic sending.</p>
+            <p>Google may retain the submitted content and the generated suggestions for a certain period to detect and investigate misuse. Please do not enter confidential information such as passwords, or personal information about yourself or others, in your notes.</p>
+            <p>*The web version does not offer AI suggestions and does not send this information.</p>
+
             <hr>
 
             <h2>3. Purpose of Use</h2>
@@ -86,6 +113,8 @@
                 <li>Backing up sync data and synchronizing across multiple devices</li>
                 <li>Improving app performance and fixing issues</li>
                 <li>Delivering push notifications</li>
+                <li>Generating AI suggestions based on your notes</li>
+                <li>Delivering ads, limiting how often they are shown, and measuring their performance</li>
                 <li>Understanding usage to improve UX</li>
             </ul>
 
@@ -93,23 +122,25 @@
 
             <h2>4. Data Management & Third-Party Sharing</h2>
             <ul>
-                <li>Your synced notes are only accessible by logging into your own account. Neither the developer nor third parties can read your notes.</li>
+                <li>Your synced notes are only accessible by logging into your own account. Neither the developer nor third parties can read your notes. However, content sent to Google for AI suggestions is handled as described in "2-7. AI Suggestions."</li>
                 <li>Authentication and sync data are stored securely on Google Cloud Platforms (Firebase).</li>
-                <li>When you perform "Delete Account" in the App, or request account/data deletion, all your authentication and sync data stored on the servers are **immediately and permanently deleted**.</li>
-                <li>We do not share personal data with third parties unless required by law.</li>
+                <li>When you complete "Delete Account" in the App, or request account/data deletion, your authentication and sync data stored on the servers are <strong>deleted</strong> and cannot be restored. During the in-app process, you can choose whether to keep or delete the notes stored on your device. Content already sent to Google for AI suggestions is not covered by this deletion.</li>
+                <li>We do not share personal data with third parties unless required by law, except for the information sent to Google for ad delivery as described in "2-6. Advertising Data" and the information sent to Google as described in "2-7. AI Suggestions."</li>
             </ul>
 
             <hr>
 
             <h2>5. Third-Party Services Used</h2>
-            <p>This App uses the following third-party services to store, authenticate, and analyze data:</p>
+            <p>This App uses the following third-party services to store, authenticate, and analyze data, to generate AI suggestions, and to deliver ads:</p>
             <ul>
                 <li><strong>Firebase Authentication</strong> (Login & authentication)</li>
                 <li><strong>Cloud Firestore</strong> (Cloud Sync & database storage)</li>
                 <li><strong>Firebase Analytics</strong> (usage analysis)</li>
                 <li><strong>Firebase Crashlytics</strong> (crash reporting)</li>
+                <li><strong>Firebase AI Logic / Gemini API</strong> (AI suggestions; iOS version only)</li>
+                <li><strong>Google AdMob</strong> (ad delivery; iOS version only)</li>
             </ul>
-            <p>Data processing complies with Google/Firebase's respective privacy policies.</p>
+            <p>Data processing complies with Google/Firebase's respective privacy policies. For how Google handles information in advertising, see <a href="https://policies.google.com/technologies/ads?hl=en" target="_blank" rel="noopener noreferrer">Google's advertising page</a>. For how information is handled in the Gemini API, see the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Gemini API Additional Terms of Service</a>.</p>
 
             <hr>
 
@@ -117,7 +148,7 @@
             <p>You have the right to:</p>
             <ul>
                 <li>View, edit, and delete your registered account and sync data</li>
-                <li>Immediately delete your account and all server-side sync data via the in-app "Delete Account" feature</li>
+                <li>Delete your account and all server-side sync data via the in-app "Delete Account" feature</li>
                 <li>Change notification settings</li>
                 <li>Request deletion of analytics-related data via our support contact</li>
             </ul>

@@ -25,7 +25,7 @@
 
         <header class="policy-header">
             <h1>プライバシーポリシー</h1>
-            <p class="policy-meta">制定日：2025年11月22日 | 最終更新日：2026年12月25日</p>
+            <p class="policy-meta">制定日：2025年11月22日 | 最終更新日：2026年12月31日</p>
         </header>
 
         <main class="policy-body">
@@ -103,6 +103,18 @@
             <p>送信された内容と生成された提案は、不正利用の検知や調査のため、Googleに一定期間保存されることがあります。パスワードなどの機密情報や、ご自身または他の方の個人情報は、メモに入力しないようお願いします。</p>
             <p>※Web版ではAIサジェスト機能を提供しておらず、この送信は行いません。</p>
 
+            <h3>2-8. 有料プランの購入に関する情報（RevenueCat）</h3>
+            <p>本アプリのiOS版では、有料プラン「PO!N Plus」の購入状況を確認するため、米国の RevenueCat, Inc. が提供するサービスを利用します。有料プランに加入していない場合も含め、アプリの利用に伴い、以下の情報が同社へ送信され、保存されることがあります。</p>
+            <ul>
+                <li>購入状況を確認するために自動で割り当てられる匿名のID</li>
+                <li>有料プランの購入・更新・解約・返金の履歴</li>
+                <li>OS、端末の種別、アプリのバージョン、言語・地域の設定</li>
+                <li>IPアドレスから推定される国</li>
+            </ul>
+            <p>※お支払いは Apple が処理します。当方および RevenueCat が、クレジットカード番号などの支払い情報を受け取ることはありません。</p>
+            <p>※メモの内容、メールアドレス、クラウド同期のユーザーIDを RevenueCat へ送信することはありません。</p>
+            <p>※Web版では有料プランを提供しておらず、この送信は行いません。</p>
+
             <hr>
 
             <h2>3. 情報の利用目的</h2>
@@ -115,6 +127,7 @@
                 <li>通知機能の提供</li>
                 <li>メモの内容に応じたAIサジェストの生成</li>
                 <li>広告の配信、表示回数の制限および効果の集計</li>
+                <li>有料プランの提供、購入状況の確認・復元および利用状況の集計</li>
                 <li>利用データに基づくアプリ改善</li>
             </ul>
 
@@ -124,14 +137,14 @@
             <ul>
                 <li>クラウド同期されたメモ内容は、ユーザー自身のアカウントからのみアクセス可能であり、開発者や第三者が閲覧することはありません。ただし、AIサジェスト機能のためにGoogleへ送信した内容の取り扱いは、「2-7. AIサジェスト機能」に記載のとおりです。</li>
                 <li>本アプリが収集するデータ（認証情報、同期データ）は、Google Cloud Platform（Firebase）のセキュアなサーバー環境において厳重に管理されます。</li>
-                <li>ユーザーがアプリ内の「アカウントの削除（退会）」の手続きを完了した場合、またはデータ消去のリクエストを行った場合、サーバー上の認証情報および同期データは<strong>削除</strong>され、復元できません。端末内のメモを残すか削除するかは、退会の手続きの際に選択できます。なお、AIサジェスト機能のためにGoogleへ送信済みの内容は、この削除の対象に含まれません。</li>
-                <li>法令に基づく場合、および「2-6. 広告配信に関する情報」に記載した広告配信のためのGoogleへの送信、「2-7. AIサジェスト機能」に記載したGoogleへの送信を除き、個人情報を第三者に提供しません。</li>
+                <li>ユーザーがアプリ内の「アカウントの削除（退会）」の手続きを完了した場合、またはデータ消去のリクエストを行った場合、サーバー上の認証情報および同期データは<strong>削除</strong>され、復元できません。端末内のメモを残すか削除するかは、退会の手続きの際に選択できます。なお、AIサジェスト機能のためにGoogleへ送信済みの内容、および有料プランの購入に関する情報は、この削除の対象に含まれません。また、アカウントを削除しても有料プランは解約されません。</li>
+                <li>法令に基づく場合、および「2-6. 広告配信に関する情報」に記載した広告配信のためのGoogleへの送信、「2-7. AIサジェスト機能」に記載したGoogleへの送信、「2-8. 有料プランの購入に関する情報」に記載したRevenueCatへの送信を除き、個人情報を第三者に提供しません。</li>
             </ul>
 
             <hr>
 
             <h2>5. 外部サービスについて</h2>
-            <p>本アプリではデータの保存・認証、分析、AIによる提案の生成および広告配信のため、以下のサービスを使用しています。</p>
+            <p>本アプリではデータの保存・認証、分析、AIによる提案の生成、広告配信および有料プランの管理のため、以下のサービスを使用しています。</p>
             <ul>
                 <li><strong>Firebase Authentication</strong>（ログイン・アカウント認証）</li>
                 <li><strong>Cloud Firestore</strong>（クラウド同期・データ保存）</li>
@@ -139,8 +152,9 @@
                 <li><strong>Firebase Crashlytics</strong>（クラッシュ解析）</li>
                 <li><strong>Firebase AI Logic / Gemini API</strong>（AIサジェストの生成。iOS版のみ）</li>
                 <li><strong>Google AdMob</strong>（広告配信。iOS版のみ）</li>
+                <li><strong>RevenueCat</strong>（有料プランの購入状況の管理。iOS版のみ）</li>
             </ul>
-            <p>各サービスのデータ処理は、GoogleおよびFirebaseのプライバシーポリシーに従います。Googleの広告における情報の取り扱いは、<a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener noreferrer">Googleの広告に関するページ</a>を、Gemini APIにおける情報の取り扱いは、<a href="https://ai.google.dev/gemini-api/terms?hl=ja" target="_blank" rel="noopener noreferrer">Gemini APIの追加利用規約</a>をご覧ください。</p>
+            <p>GoogleおよびFirebaseの各サービスのデータ処理は、それぞれのプライバシーポリシーに従います。Googleの広告における情報の取り扱いは、<a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener noreferrer">Googleの広告に関するページ</a>を、Gemini APIにおける情報の取り扱いは、<a href="https://ai.google.dev/gemini-api/terms?hl=ja" target="_blank" rel="noopener noreferrer">Gemini APIの追加利用規約</a>を、RevenueCatにおける情報の取り扱いは、<a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCatのプライバシーポリシー（英語）</a>をご覧ください。</p>
 
             <hr>
 
